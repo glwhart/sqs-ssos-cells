@@ -1,0 +1,26 @@
+HCP binary SQS/SSOS of the paper (structures: sqs_hcp_16atoms_A8B8 sqs_hcp_32atoms_A28B4 sqs_hcp_32atoms_A4B28 sqs_hcp_32atoms_A24B8 sqs_hcp_32atoms_A8B24 sqs_hcp_32atoms_A20B12 sqs_hcp_32atoms_A12B20 ssos_hcp_2of3_10atoms_A5B5 ssos_hcp_1of3_16atoms_A8B8 ssos_hcp_3of3_18atoms_A9B9)
+bulk
+  1.0000000000 0.0000000000 0.0000000000 # a1 parent lattice vector
+  -0.5000000000 0.8660254038 0.0000000000 # a2 parent lattice vector
+  0.0000000000 0.0000000000 1.6329931619 # a3 parent lattice vector
+    2 # Number of points in the multilattice
+  0.0000000000 0.0000000000 0.0000000000 # d01 d-vector, labels: 0/1
+  0.0000000000 0.5773502692 0.8164965809 # d02 d-vector, labels: 0/1
+ 2-nary case
+   1  16 # Starting and ending cell sizes for search
+ 0.10000000E-02 # Epsilon (finite precision parameter)
+Concentration check:
+    F
+partial list of labelings (complete labelings only) is used
+Equivalency list: 1 2
+start   #tot      HNF     Hdegn   labdegn   Totdegn   #size idx    pg    SNF             HNF                 Left transform                          labeling
+          1         1       1        1        1           8   8     1   1  1  8    1  0  2  1  3  4    1    0    0    1    2   -1   -2   -3    2   0000101111001011
+          2         2       1        1        1          16  16     1   1  1 16    1  0  1  3  6 16    1    0    0    0    1    0   -3   -6    1   10000000001000000000000000010001
+          3         3       1        1        1          16  16     1   1  1 16    1  0  1  3  6 16    1    0    0    0    1    0   -3   -6    1   01111111110111111111111111101110
+          4         4       1        1        1          16  16     1   1  1 16    1  0  1  2  5 16    1    0    0    0    1    0   -2   -5    1   10000010001000000000001010000111
+          5         5       1        1        1          16  16     1   1  1 16    1  0  1  2  5 16    1    0    0    0    1    0   -2   -5    1   01111101110111111111110101111000
+          6         6       1        1        1          16  16     1   1  2  8    2  0  2  1  1  4    0    0    1    0    1    0   -1   -1    2   00000010001000111000010100101111
+          7         7       1        1        1          16  16     1   1  2  8    2  0  2  1  1  4    0    0    1    0    1    0   -1   -1    2   11111101110111000111101011010000
+          8         8       1        1        1           5   5     1   1  1  5    1  0  1  1  1  5    1    0    0    0    1    0   -1   -1    1   0001100111
+          9         9       1        1        1           8   8     1   1  1  8    1  0  2  1  3  4    1    0    0    1    2   -1   -2   -3    2   0000101111001011
+         10        10       1        1        1           9   9     1   1  3  3    1  2  3  1  0  3    1    0    0   -2    1    0   -1    0    1   001001010110011110

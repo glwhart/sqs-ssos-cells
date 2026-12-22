@@ -1,0 +1,20 @@
+BCC quinary SQS/SSOS of the paper (structures: sqs_bcc_15atoms_A3B3C3D3E3 ssos_bcc_1of4_10atoms_A2B2C2D2E2 ssos_bcc_2of4_10atoms_A2B2C2D2E2 ssos_bcc_3of4_15atoms_A3B3C3D3E3 ssos_bcc_4of4_10atoms_A2B2C2D2E2)
+bulk
+  -0.5000000000 0.5000000000 0.5000000000 # a1 parent lattice vector
+  0.5000000000 -0.5000000000 0.5000000000 # a2 parent lattice vector
+  0.5000000000 0.5000000000 -0.5000000000 # a3 parent lattice vector
+    1 # Number of points in the multilattice
+  0.0000000000 0.0000000000 0.0000000000 # d01 d-vector, labels: 0/1/2/3/4
+ 5-nary case
+   1  15 # Starting and ending cell sizes for search
+ 0.10000000E-02 # Epsilon (finite precision parameter)
+Concentration check:
+    F
+partial list of labelings (complete labelings only) is used
+Equivalency list: 1
+start   #tot      HNF     Hdegn   labdegn   Totdegn   #size idx    pg    SNF             HNF                 Left transform                          labeling
+          1         1       1        1        1          15  15     1   1  1 15    1  0  1  3  4 15    1    0    0    0    1    0   -3   -4    1   001024422433311
+          2         2       1        1        1          10  10     1   1  1 10    1  0  1  5  8 10    1    0    0    0    1    0   -5   -8    1   0221313404
+          3         3       1        1        1          10  10     1   1  1 10    1  0  1  1  3 10    1    0    0    0    1    0   -1   -3    1   0032112443
+          4         4       1        1        1          15  15     1   1  1 15    1  0  1  2  5 15    1    0    0    0    1    0   -2   -5    1   111024432203304
+          5         5       1        1        1          10  10     1   1  1 10    1  0  1  5  8 10    1    0    0    0    1    0   -5   -8    1   0331414202

@@ -1,0 +1,30 @@
+# ssos_hcp_2of3_10atoms_A5B5: HCP binary SSOS of three, member 2, weight 0.334, x = 1/2 (fraction of B), N = 10; enumlib HNF (a b c d e f) 1 0 1 1 1 5, labeling 0001100111; lattice parameter a = 1
+data_ssos_hcp_2of3_10atoms_A5B5
+_cell_length_a    1.7320508076
+_cell_length_b    1.9148542155
+_cell_length_c    2.5819888975
+_cell_angle_alpha 70.29971562
+_cell_angle_beta  90.00000000
+_cell_angle_gamma 116.88922669
+_symmetry_space_group_name_H-M 'P 1'
+_symmetry_Int_Tables_number 1
+loop_
+_symmetry_equiv_pos_as_xyz
+  'x, y, z'
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+  A1 A 0.0000000000 0.0000000000 0.0000000000 1.0
+  A2 A 0.5333333333 0.4000000000 0.1000000000 1.0
+  A3 A 0.2000000000 0.4000000000 0.6000000000 1.0
+  A4 A 0.6000000000 0.2000000000 0.8000000000 1.0
+  A5 A 0.1333333333 0.6000000000 0.9000000000 1.0
+  B1 B 0.4000000000 0.8000000000 0.2000000000 1.0
+  B2 B 0.9333333333 0.2000000000 0.3000000000 1.0
+  B3 B 0.8000000000 0.6000000000 0.4000000000 1.0
+  B4 B 0.3333333333 0.0000000000 0.5000000000 1.0
+  B5 B 0.7333333333 0.8000000000 0.7000000000 1.0

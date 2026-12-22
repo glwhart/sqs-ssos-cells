@@ -1,0 +1,30 @@
+# ssos_bcc_4of4_10atoms_A2B2C2D2E2: BCC quinary SSOS of four, member 4, weight 0.124976, N = 10, species A-E in order of increasing Mendeleev number; enumlib HNF (a b c d e f) 1 0 1 5 8 10, labeling 0331414202; lattice parameter a = 1
+data_ssos_bcc_4of4_10atoms_A2B2C2D2E2
+_cell_length_a    1.4142135624
+_cell_length_b    1.7320508076
+_cell_length_c    2.1794494718
+_cell_angle_alpha 97.61137852
+_cell_angle_beta  71.06817682
+_cell_angle_gamma 90.00000000
+_symmetry_space_group_name_H-M 'P 1'
+_symmetry_Int_Tables_number 1
+loop_
+_symmetry_equiv_pos_as_xyz
+  'x, y, z'
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+  A1 A 0.0000000000 0.0000000000 0.0000000000 1.0
+  A2 A 0.4000000000 0.2000000000 0.2000000000 1.0
+  B1 B 0.0000000000 0.5000000000 0.0000000000 1.0
+  B2 B 0.4000000000 0.7000000000 0.2000000000 1.0
+  C1 C 0.2000000000 0.1000000000 0.6000000000 1.0
+  C2 C 0.6000000000 0.3000000000 0.8000000000 1.0
+  D1 D 0.8000000000 0.9000000000 0.4000000000 1.0
+  D2 D 0.6000000000 0.8000000000 0.8000000000 1.0
+  E1 E 0.8000000000 0.4000000000 0.4000000000 1.0
+  E2 E 0.2000000000 0.6000000000 0.6000000000 1.0

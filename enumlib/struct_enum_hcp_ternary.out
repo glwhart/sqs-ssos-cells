@@ -1,0 +1,21 @@
+HCP ternary SQS/SSOS of the paper (structures: sqs_hcp_24atoms_A8B8C8 ssos_hcp_1of4_30atoms_A10B10C10 ssos_hcp_2of4_24atoms_A8B8C8 ssos_hcp_3of4_30atoms_A10B10C10 ssos_hcp_4of4_30atoms_A10B10C10)
+bulk
+  1.0000000000 0.0000000000 0.0000000000 # a1 parent lattice vector
+  -0.5000000000 0.8660254038 0.0000000000 # a2 parent lattice vector
+  0.0000000000 0.0000000000 1.6329931619 # a3 parent lattice vector
+    2 # Number of points in the multilattice
+  0.0000000000 0.0000000000 0.0000000000 # d01 d-vector, labels: 0/1/2
+  0.0000000000 0.5773502692 0.8164965809 # d02 d-vector, labels: 0/1/2
+ 3-nary case
+   1  15 # Starting and ending cell sizes for search
+ 0.10000000E-02 # Epsilon (finite precision parameter)
+Concentration check:
+    F
+partial list of labelings (complete labelings only) is used
+Equivalency list: 1 2
+start   #tot      HNF     Hdegn   labdegn   Totdegn   #size idx    pg    SNF             HNF                 Left transform                          labeling
+          1         1       1        1        1          12  12     1   1  1 12    1  0  1  2  3 12    1    0    0    0    1    0   -2   -3    1   110012120222122011000102
+          2         2       1        1        1          15  15     1   1  1 15    1  0  1  2  5 15    1    0    0    0    1    0   -2   -5    1   220101002112110100210202021212
+          3         3       1        1        1          12  12     1   1  1 12    1  0  1  1  5 12    1    0    0    0    1    0   -1   -5    1   222110022110210101002201
+          4         4       1        1        1          15  15     1   1  1 15    1  0  1  2  5 15    1    0    0    0    1    0   -2   -5    1   111202102220200111021010122002
+          5         5       1        1        1          15  15     1   1  1 15    1  0  1  2  4 15    1    0    0    0    1    0   -2   -4    1   110102102002222122210011001012

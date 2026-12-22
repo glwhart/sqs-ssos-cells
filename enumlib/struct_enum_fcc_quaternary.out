@@ -1,0 +1,20 @@
+FCC quaternary SQS/SSOS of the paper (structures: sqs_fcc_12atoms_A3B3C3D3 ssos_fcc_1of4_16atoms_A4B4C4D4 ssos_fcc_2of4_16atoms_A4B4C4D4 ssos_fcc_3of4_16atoms_A4B4C4D4 ssos_fcc_4of4_16atoms_A4B4C4D4)
+bulk
+  0.0000000000 0.5000000000 0.5000000000 # a1 parent lattice vector
+  0.5000000000 0.0000000000 0.5000000000 # a2 parent lattice vector
+  0.5000000000 0.5000000000 0.0000000000 # a3 parent lattice vector
+    1 # Number of points in the multilattice
+  0.0000000000 0.0000000000 0.0000000000 # d01 d-vector, labels: 0/1/2/3
+ 4-nary case
+   1  16 # Starting and ending cell sizes for search
+ 0.10000000E-02 # Epsilon (finite precision parameter)
+Concentration check:
+    F
+partial list of labelings (complete labelings only) is used
+Equivalency list: 1
+start   #tot      HNF     Hdegn   labdegn   Totdegn   #size idx    pg    SNF             HNF                 Left transform                          labeling
+          1         1       1        1        1          12  12     1   1  1 12    1  0  1  2  9 12    1    0    0    0    1    0   -2   -9    1   220111303023
+          2         2       1        1        1          16  16     1   1  2  8    1  0  2  2  0  8    1    0    0    0    1    0   -2    0    1   2231102001313023
+          3         3       1        1        1          16  16     1   1  4  4    1  1  4  3  0  4    1    0    0   -1    1    0   -3    0    1   1113103332002202
+          4         4       1        1        1          16  16     1   1  2  8    1  0  2  3  4  8    1    0    0    0    1    0   -3   -2    1   1123120323302001
+          5         5       1        1        1          16  16     1   1  2  8    1  1  2  1  4  8    1    0    0   -1    1    0    1   -2    1   1133012013032220
