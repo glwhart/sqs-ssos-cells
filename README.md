@@ -3,7 +3,7 @@
 Structure files for the recommended cells of
 
 G. L. W. Hart and D. Reith, "Revisiting special quasirandom structures and small sets of ordered structures,"
-submitted to Physical Review Materials (2026). The arXiv link will be added here when the preprint appears.
+submitted to Physical Review Materials (2026). The preprint is arXiv:2612.37977 (https://arxiv.org/abs/2612.37977).
 
 The 76 structures are the special quasirandom structures (SQSs) and small sets of ordered structures (SSOSs) of the
 paper's Table I, for random alloys of two to five species on the FCC, BCC and HCP lattices. Each is given as a VASP
