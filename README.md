@@ -14,8 +14,9 @@ in which the elements of an alloy of three to five species go on the labels A, B
 
 These are the files of the paper's Supplemental Material (`sqs_cells.zip`).
 
-The folder `more_compositions/` adds binary SQSs at x = 1/6, 1/5, 1/3 and 2/5 (and 1 − x) on all three lattices, cells of 24
-and 30 atoms chosen after submission by the same method. They are not in the paper's table. Their `README.txt` lists each
-cell with its expected error.
+The folder `more_compositions/` adds SQSs chosen after submission by the same method, on all three lattices. They are not
+in the paper's table. There are binary SQSs at x = 1/6, 1/5, 1/3 and 2/5 (and 1 − x), cells of 24 and 30 atoms, and SQSs
+of 30 and 32 atoms for alloys of three to five species in which one element, chosen by the user, has a different
+concentration from the others (for example 1/2, 1/4, 1/4). Its `README.txt` lists each cell with its expected error.
 
 License: CC BY 4.0 (see `LICENSE`).

@@ -1,0 +1,18 @@
+HCP ternary SQSs with one element different; labels 0 = X (the element the user chooses), 1 = A, 2 = B (the others by increasing Mendeleev number) (structures: sqs_hcp_32atoms_X16A8B8 sqs_hcp_30atoms_X6A12B12)
+bulk
+  1.0000000000 0.0000000000 0.0000000000 # a1 parent lattice vector
+  -0.5000000000 0.8660254038 0.0000000000 # a2 parent lattice vector
+  0.0000000000 0.0000000000 1.6329931619 # a3 parent lattice vector
+    2 # Number of points in the multilattice
+  0.0000000000 0.0000000000 0.0000000000 # d01 d-vector, labels: 0/1/2
+  0.0000000000 0.5773502692 0.8164965809 # d02 d-vector, labels: 0/1/2
+ 3-nary case
+   1  16 # Starting and ending cell sizes for search
+ 0.10000000E-02 # Epsilon (finite precision parameter)
+Concentration check:
+    F
+partial list of labelings (complete labelings only) is used
+Equivalency list: 1 2
+start   #tot      HNF     Hdegn   labdegn   Totdegn   #size idx    pg    SNF             HNF                 Left transform                          labeling
+          1         1       1        1        1          16  16     1   1  2  8    1  0  2  1  0  8    1    0    0    0    1    0   -1    0    1   00002102211021000022112000020011
+          2         2       1        1        1          15  15     1   1  1 15    1  0  1  2  4 15    1    0    0    0    1    0   -2   -4    1   011121011122202222101220122110
